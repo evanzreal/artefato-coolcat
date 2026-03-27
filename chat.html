@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Testar Agente — Pine Tree Farm</title>
+<title>Testar Agente — CoolCat</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --forest:#1a3d2b;--pine:#2D6A4F;--sage:#52B788;--moss:#74C69D;
-  --mist:#B7E4C7;--dew:#D8F3DC;--amber:#D4A853;--stone:#6B7280;
-  --parchment:#F7F4EF;--ink:#1C1F1A;
+  --forest:#1a1a1a;--pine:#2d2d2d;--sage:#FF6B2B;--moss:#FF8F5E;
+  --mist:#FFCAB0;--dew:#FFF0E8;--amber:#F5A623;--stone:#6B7280;
+  --parchment:#F5F5F3;--ink:#1C1C1A;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 body{font-family:'Outfit',sans-serif;background:var(--parchment);color:var(--ink);height:100dvh;display:flex;flex-direction:column;}
@@ -20,8 +20,8 @@ body{font-family:'Outfit',sans-serif;background:var(--parchment);color:var(--ink
 .nav-circle{width:32px;height:32px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;}
 .nav-title{font-family:'DM Serif Display',serif;font-size:15px;color:#fff;line-height:1.2;}
 .nav-sub{font-size:9px;color:var(--moss);letter-spacing:.1em;text-transform:uppercase;}
-.back-btn{display:flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(82,183,136,.12);border:1px solid rgba(82,183,136,.3);border-radius:8px;color:var(--sage);font-size:12px;font-family:'Outfit',sans-serif;text-decoration:none;transition:background .2s;}
-.back-btn:hover{background:rgba(82,183,136,.22);}
+.back-btn{display:flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(255,107,43,.12);border:1px solid rgba(255,107,43,.3);border-radius:8px;color:var(--sage);font-size:12px;font-family:'Outfit',sans-serif;text-decoration:none;transition:background .2s;}
+.back-btn:hover{background:rgba(255,107,43,.22);}
 
 /* LAYOUT */
 .layout{flex:1;display:flex;overflow:hidden;}
@@ -110,9 +110,9 @@ body{font-family:'Outfit',sans-serif;background:var(--parchment);color:var(--ink
 
 <nav class="nav">
   <div class="nav-logo">
-    <div class="nav-circle">🌲</div>
+    <div class="nav-circle">🐱</div>
     <div>
-      <div class="nav-title">Pine Tree Farm</div>
+      <div class="nav-title">CoolCat</div>
       <div class="nav-sub">Teste do Agente</div>
     </div>
   </div>
@@ -124,18 +124,18 @@ body{font-family:'Outfit',sans-serif;background:var(--parchment);color:var(--ink
   <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="sidebar-head">
-      <h2>Agente Pinetree</h2>
+      <h2>Agente CoolCat</h2>
       <p><span class="status-dot"></span>Online · Pronto para atendimento</p>
     </div>
 
     <div class="sidebar-section">
       <div class="sidebar-label">Fases do Atendimento</div>
-      <div class="phase-item" id="phase-1"><div class="phase-dot" style="background:#52B788"></div>1 · Boas-vindas</div>
-      <div class="phase-item" id="phase-2"><div class="phase-dot" style="background:#74C69D"></div>2 · Captura de E-mail</div>
-      <div class="phase-item" id="phase-3"><div class="phase-dot" style="background:#D4A853"></div>3 · Apresentar Produtos</div>
-      <div class="phase-item" id="phase-4"><div class="phase-dot" style="background:#C9705A"></div>4 · Agente Especialista</div>
-      <div class="phase-item" id="phase-5"><div class="phase-dot" style="background:#2D6A4F"></div>5 · Qualificação</div>
-      <div class="phase-item" id="phase-6"><div class="phase-dot" style="background:#1a3d2b"></div>6 · Encerramento</div>
+      <div class="phase-item" id="phase-1"><div class="phase-dot" style="background:#FF6B2B"></div>1 · Boas-vindas + Redes</div>
+      <div class="phase-item" id="phase-2"><div class="phase-dot" style="background:#FF8F5E"></div>2 · Captura de E-mail</div>
+      <div class="phase-item" id="phase-3"><div class="phase-dot" style="background:#F5A623"></div>3 · Promoções em Destaque</div>
+      <div class="phase-item" id="phase-4"><div class="phase-dot" style="background:#E05A2B"></div>4 · Menu + Catálogo</div>
+      <div class="phase-item" id="phase-5"><div class="phase-dot" style="background:#2d2d2d"></div>5 · Carrinho + Pagamento</div>
+      <div class="phase-item" id="phase-6"><div class="phase-dot" style="background:#1a1a1a"></div>6 · Encerramento</div>
     </div>
 
     <button class="reset-btn" onclick="resetChat()">↺ Reiniciar conversa</button>
@@ -144,22 +144,22 @@ body{font-family:'Outfit',sans-serif;background:var(--parchment);color:var(--ink
   <!-- CHAT -->
   <div class="chat-wrap">
     <div class="chat-topbar">
-      <div class="agent-avatar">🌲</div>
+      <div class="agent-avatar">🐱</div>
       <div>
-        <div class="agent-name">Agente Pinetree</div>
+        <div class="agent-name">Agente CoolCat</div>
         <div class="agent-status">online</div>
       </div>
     </div>
 
     <div class="messages" id="messages">
       <div class="empty-state" id="empty-state">
-        <div class="empty-icon">🌲</div>
+        <div class="empty-icon">🐱</div>
         <div class="empty-title">Olá! Tudo pronto.</div>
-        <div class="empty-desc">Inicie uma conversa para testar o agente de atendimento da Pine Tree Farm.</div>
+        <div class="empty-desc">Inicie uma conversa para testar o agente de atendimento da CoolCat.</div>
         <div class="quick-btns">
           <button class="quick-btn" onclick="sendQuick('oi')">👋 Dizer oi</button>
-          <button class="quick-btn" onclick="sendQuick('quero informações sobre aniversário')">🎉 Perguntar sobre aniversário</button>
-          <button class="quick-btn" onclick="sendQuick('quero saber sobre colônia de férias')">🏕️ Perguntar sobre colônia</button>
+          <button class="quick-btn" onclick="sendQuick('quero ver as camisetas')">👕 Perguntar sobre camisetas</button>
+          <button class="quick-btn" onclick="sendQuick('quais são as promoções?')">🔥 Ver promoções</button>
         </div>
       </div>
     </div>
@@ -273,7 +273,7 @@ function renderBubble(content, role, time, isFirst, isLast) {
   }
 
   if (role === 'bot') {
-    const sender = isFirst ? '<div class="bubble-sender">🤖 Sofia — Agente Pinetree</div>' : '';
+    const sender = isFirst ? '<div class="bubble-sender">🐱 Cat — Agente CoolCat</div>' : '';
     const timestamp = isLast ? `<div class="bubble-time">${time}</div>` : '';
     bubble.innerHTML = `${sender}${inner}${timestamp}`;
   } else {
@@ -404,9 +404,9 @@ function resetChat() {
   const messages = document.getElementById('messages');
   messages.innerHTML = `
     <div class="empty-state" id="empty-state">
-      <div class="empty-icon">🌲</div>
+      <div class="empty-icon">🐱</div>
       <div class="empty-title">Olá! Tudo pronto.</div>
-      <div class="empty-desc">Inicie uma conversa para testar o agente de atendimento da Pine Tree Farm.</div>
+      <div class="empty-desc">Inicie uma conversa para testar o agente de atendimento da CoolCat.</div>
       <div class="quick-btns">
         <button class="quick-btn" onclick="sendQuick('oi')">👋 Dizer oi</button>
         <button class="quick-btn" onclick="sendQuick('quero informações sobre aniversário')">🎉 Perguntar sobre aniversário</button>
