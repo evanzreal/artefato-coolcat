@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m http.server 8080)",
+      "Bash(gh repo view evanzreal/artefato_pine)",
+      "Bash(gh repo list evanzreal --limit 20)",
+      "Bash(gh repo view evanzreal/artefato-pine)",
+      "Bash(gh org list)",
+      "Bash(gh repo list evanzreal --limit 100)",
+      "Bash(python3 -m http.server 8181)"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vercel --version)",
+      "Bash(npm install -g vercel)",
+      "Bash(npx vercel whoami)",
+      "Bash(npx vercel --yes --prod)",
+      "Bash(npx vercel rm artefato_pine --yes)",
+      "Bash(gh auth status)",
+      "Bash(gh auth switch --user evanzreal)",
+      "Bash(gh repo create artefato-pine --private --source=. --remote=origin --push)",
+      "Bash(npx vercel link --yes)",
+      "Bash(npx vercel --prod --yes)",
+      "Bash(npx vercel ls)",
+      "Bash(npx vercel inspect artefatopine-o2iyywhor-evanzreals-projects.vercel.app --logs)",
+      "Bash(npx vercel logs artefatopine-o2iyywhor-evanzreals-projects.vercel.app)",
+      "Bash(npx vercel redeploy artefatopine-bokqz6ae6-evanzreals-projects.vercel.app --yes)",
+      "Bash(git -C \"/Users/evanz/Documents/Design/Trabalhos/Bios Consulting/PineTree/Artefatos/artefato_pine\" config user.email)",
+      "Bash(git -C \"/Users/evanz/Documents/Design/Trabalhos/Bios Consulting/PineTree/Artefatos/artefato_pine\" config user.name)",
+      "Bash(git config --global user.email)",
+      "Bash(git config --global user.name)",
+      "Bash(git config --global user.email \"evanzmcrap@gmail.com\")",
+      "Bash(git config --global user.name \"evanzreal\")"
+    ]
+  }
+}
