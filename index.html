@@ -230,7 +230,7 @@ footer{background:var(--forest);border-top:2px solid var(--sage);padding:28px 40
   </div>
   <div class="nav-links">
     <a class="nav-btn" href="#inicio">🏠 Início</a>
-    <a class="nav-btn active" href="#agente">🤖 Agente</a>
+    <a class="nav-btn" href="#agente">🤖 Agente</a>
     <a class="nav-btn" href="#sistema">⚙️ Sistema</a>
     <a class="nav-btn" href="#crm">📋 CRM</a>
     <!-- <a class="nav-btn" href="#evaluation">🧪 Evaluation</a> -->
@@ -1096,3 +1096,38 @@ footer{background:var(--forest);border-top:2px solid var(--sage);padding:28px 40
       <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--stone)"><div style="width:28px;height:11px;border-radius:3px;background:var(--pine)"></div>Testes / QA</div>
       <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--stone)"><div style="width:28px;height:11px;border-radius:3px;background:var(--forest)"></div>Lançamento</div>
     </div>
+
+<script>
+(function(){
+  const sections = ['inicio','agente','sistema','crm','conversacional','plano'];
+  const btns = document.querySelectorAll('.nav-btn');
+
+  function setActive(id) {
+    btns.forEach(b => {
+      const href = b.getAttribute('href');
+      if (href === '#' + id) b.classList.add('active');
+      else b.classList.remove('active');
+    });
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) setActive(e.target.id);
+    });
+  }, { rootMargin: '-50% 0px -50% 0px', threshold: 0 });
+
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+
+  btns.forEach(b => {
+    b.addEventListener('click', e => {
+      const id = b.getAttribute('href').slice(1);
+      setActive(id);
+    });
+  });
+})();
+</script>
+</body>
+</html>
